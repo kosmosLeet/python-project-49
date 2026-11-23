@@ -10,7 +10,7 @@ def engine(module):
     print(module.RULE)
     current_round = 0
     while current_round < MAX_ROUND:
-        current_value, correct_value = module.make_logic()
+        current_value, correct_value = module.game_logic()
         print(f"Question: {current_value}")
         answer = string("Your answer: ")
         if answer != str(correct_value):
