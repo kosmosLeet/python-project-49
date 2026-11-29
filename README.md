@@ -105,6 +105,11 @@
 Ниже представлена видеодемонстрация работы приложения Brain Games.
 
 brain-even - https://asciinema.org/connect/8746e952-adec-44e3-8f6e-5fdaa71f721a
+
 brain-calc - https://asciinema.org/a/oYsEUDD4YZHs7MQ0
+
 brain-gcd - https://asciinema.org/a/LAqT1Ow5s9NJW6Dj
+
 brain-progression - https://asciinema.org/a/7N1YxNY8tfcd3eTh
+
+brain-prime - https://asciinema.org/a/okK2RRrw86iPdQhB

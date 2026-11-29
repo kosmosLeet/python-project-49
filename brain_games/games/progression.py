@@ -1,5 +1,5 @@
-import math
 from random import randint
+
 
 RULE = "What number is missing in the progression?"
 PROGRESSION_LENGTH = 10
