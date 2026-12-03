@@ -15,10 +15,10 @@ def engine(module):
         answer = string("Your answer: ")
         if answer != str(correct_value):
             print(
-                f'"{answer}" is wrong answer ;(\nCorrect answer was "{correct_value}".'
+                f'"{answer}" is wrong answer ;(. Correct answer was "{correct_value}".'
             )
             print(f"Let's try again, {username}!")
             return
-        print("Correct")
+        print("Correct!")
         current_round += 1
     print(f"Congratulations, {username}!")
