@@ -13,7 +13,7 @@ def game_logic():
 
     number1 = randint(1, 100)
     number2 = randint(1, 100)
-    operation = choice(list(operations))
-    question_user = f"{number1} {operation} {number2}"
-    corr_answer = str(operations[operation](number1, number2))
+    sign = choice(list(operations))
+    question_user = f"{number1} {sign} {number2}"
+    corr_answer = str(operations[sign](number1, number2))
     return question_user, corr_answer
