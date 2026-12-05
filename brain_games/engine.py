@@ -15,7 +15,7 @@ def engine(module):
         answer = string("Your answer: ")
         if answer != str(correct_value):
             print(
-                f'"{answer}" is wrong answer ;(."'
+                f'"{answer}" is wrong answer ;(. '
                 f'Correct answer was "{correct_value}".'
             )
             print(f"Let's try again, {username}!")
