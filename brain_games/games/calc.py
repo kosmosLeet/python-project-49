@@ -12,7 +12,7 @@ def game_logic():
     }
     number1 = randint(1, 100)
     number2 = randint(1, 100)
-    operator = choice(list(operations))
+    operation = choice(list(operations))
     question_user = f"{number1} {operator} {number2}"
-    corr_answer = operations[operator](number1, number2)
+    corr_answer = operations[operation](number1, number2)
     return question_user, corr_answer
