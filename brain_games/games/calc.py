@@ -1,3 +1,4 @@
+import operator
 from random import choice, randint
 
 RULE = "What is the result of the expression?"
@@ -5,9 +6,9 @@ RULE = "What is the result of the expression?"
 
 def game_logic():
     operations = {
-        "+": lambda x, y: x + y,
-        "-": lambda x, y: x - y,
-        "*": lambda x, y: x * y,
+        "+": operator.add,
+        "-": operator.sub,
+        "*": operator.mul,
     }
     number1 = randint(1, 100)
     number2 = randint(1, 100)
